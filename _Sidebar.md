@@ -1,0 +1,1 @@
+* How to Train a YOLOv8 Alogirithm and Upload it to Huawei Cloud
