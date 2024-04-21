@@ -7,7 +7,7 @@
 5. [Upload the algorithm model to Roboflow](#upload-the-algorithm-model-to-roboflow)
 
 # Create a Docker Image for Training a Model
-We built our own Docker Image based on a Hawei Docker with CUDA support.
+We built our own Docker Image based on a Huawei Docker with CUDA support.
 1. Get an Elastic Cloud Server (ECS) instance with only CPU, RAM and Disk resources. We used "General Computing s6" with 4 vCPUs, 8 GB RAM and 110 GB Disk.
 2. Install Docker on the ECS instance.
 ```bash
